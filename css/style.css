@@ -198,7 +198,10 @@ color:var( --secondary-color);
     text-align:center;
     color:var(--primary-color);
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+.book-card:hover{
+    transform:translateY(-5px);
 }
 .book-card img{
     display:block;
@@ -270,7 +273,10 @@ color:var( --secondary-color);
     text-align:center;
     color:var(--primary-color);
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition:transform 0.3s ease;
+}
+.category-card:hover{
+    transform:translateY(-5px);
 }
 .category-card h3{
     font-size:30px;
@@ -378,6 +384,13 @@ color:var( --secondary-color);
     max-width:1200px;
     margin:0 auto;
 }
+@media(max-width:480px){
+    .books-collection{
+        grid-template-columns: 1fr;
+        gap:15px;
+        padding:0 12px;
+    }
+}
 .listing-card{
     display:flex;
     flex-wrap:nowrap;
@@ -453,6 +466,35 @@ color:var( --secondary-color);
     font-size:25px;
     margin-bottom:10px;
     line-height:1.6;
+}
+@media(max-width:480px){
+    .book-details-container{
+        flex-direction:column;
+        align-items:center;
+        gap:20px;
+        margin: 20px 12px;
+        padding:15px;
+    }
+    .book-image img{
+    width:100%;
+    height:auto;
+    max-width:240px;
+    } 
+    .book-details-container .details{
+    width:100%;
+    padding:10px;
+   }
+   .book-details-container .details h1{
+    font-size:28px;
+     }
+     .book-details-container .details a{
+        display:inline-block;
+        padding:10px 25px;
+        font-size:16px;
+        white-space:normal;
+     }
+
+
 }
 .book-author{
     font-size:15px;
@@ -535,9 +577,20 @@ color:var( --secondary-color);
     margin:0 auto;
     padding:10px 20px;
 }
+@media(max-width:480px){
+    .related-books-container{
+        grid-template-columns:1fr;
+        gap:15px;
+        padding:10px;
+    }
+}
 .related-book-card{
     text-align:center;
     padding:20px;
+    transition:transform 0.3s ease;
+}
+.related-book-card:hover{
+    transform:translateY(-5px);
 }
 .related-book-card .image img{
    display:block;
@@ -596,9 +649,6 @@ color:var( --secondary-color);
     color: var(--primary-color);
     min-height: 250px;
     margin: 18px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     text-align: center;
 }
 
@@ -613,15 +663,26 @@ color:var( --secondary-color);
 }
 
 
-/* CONTACT INFORMATION AND FORM */
-
 .contactus-container {
     display: flex;
     gap: 20px;
     margin: 20px;
     align-items: stretch;
 }
+@media (max-width: 480px) {
 
+    .contactus-container {
+        flex-direction: column;
+        gap: 15px;
+        margin: 12px;
+    }
+
+    .contact-information,
+    .message {
+        width: 100%;
+        padding: 20px;
+    }
+}
 .contact-information,
 .message {
     flex: 1;
@@ -641,9 +702,6 @@ color:var( --secondary-color);
 .message p {
     line-height: 1.6;
 }
-
-
-/* CONTACT FORM */
 
 .form-message {
     display: flex;
