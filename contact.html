@@ -15,7 +15,7 @@
             <ul class="navlinks">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="books.html">Books</a></li>
-                <li><a href="Categories">Categories</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -42,21 +42,21 @@
             <div class="message">
                 <h2>Send us a Message</h2>
                 <p>Have a question or suggestion? We're here to help</p>
-                <form class="form-message">
+                <form class="form-message" id="contact-form">
                 <label for="name">Name</label>
-                <input type="text" id="name" placeholder="Your Name">
+                <input type="text" id="name" placeholder="Your Name" required>
                 <label for="email">Email</label>
-                <input type="text" id="email" placeholder="Your Email">
-                <label for="subject" >Subject field</label>
-                <select id="subject">
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <label for="subject" required>Subject field</label>
+                <select id="subject" >
                     <option value="">Select a subject</option>
                     <option value="books">Books</option>
                     <option value="authors">Authors</option>
                     <option value="publishers">publishers</option>
                 </select>
                 <label for="message">Message</label>
-                <textarea id="message" rows="5" placeholder="Your Message"></textarea>
-                <button type="button">Submit Message</button>
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Submit Message</button>
                 </form>
 
 
