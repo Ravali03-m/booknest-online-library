@@ -221,7 +221,7 @@ color:var( --secondary-color);
 .book-price{
  font-weight:bold;
 }
-.book-button{
+.book-button, .wishlist-btn {
     display:inline-block;
     background-color:var(--primary-color);
     color:var(--white-color);
@@ -232,6 +232,7 @@ color:var( --secondary-color);
     border-radius:6px;
     padding:14px 22px;
     font-size:15px;
+    margin: 14px 15px;
     
 }
 .popular-categories{
