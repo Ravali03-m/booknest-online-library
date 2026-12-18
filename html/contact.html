@@ -44,9 +44,14 @@
                 <p>Have a question or suggestion? We're here to help</p>
                 <form class="form-message" id="contact-form">
                 <label for="name">Name</label>
-                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                <span id="name-error" class="error-message"></span>
                 <label for="email">Email</label>
                 <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <span id="email-error" class="error-message"></span>
+                <label for="phone">PhoneNumber</label>
+                <input type="tel" id="phone" name="phone">
+                <span id="phone-error" class="error-message"></span>
                 <label for="subject" required>Subject field</label>
                 <select id="subject" >
                     <option value="">Select a subject</option>
@@ -56,7 +61,7 @@
                 </select>
                 <label for="message">Message</label>
                 <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-                <button type="submit">Submit Message</button>
+               <button type="submit">Submit</button>
                 </form>
 
 
@@ -85,6 +90,6 @@
         </div>
 
     </footer>
-
+<script src="../js/contact.js"></script>
 </body>
 </html>
